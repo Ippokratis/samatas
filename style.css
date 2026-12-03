@@ -77,6 +77,10 @@ footer p { font-size: 14px; }
 /* Pictures on the plugin pages. */
 figure { margin: 8px 0 16px 0; }
 .pic { display: block; width: 100%; height: auto; border-radius: 4px; }
+.thumb { max-width: 480px; margin: 8px auto 24px auto; }
+.thumb a { display: block; }
+.thumb { max-width: 480px; margin: 8px auto 24px auto; }
+.thumb a { display: block; }
 
 /* Landing page (samatas_analyzer.html, body class "landing"). */
 body.landing { overflow-x: clip; }

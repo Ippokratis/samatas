@@ -11,7 +11,7 @@
     <link rel="canonical" href="https://ippokratis.github.io/samatas/" />
     <meta
       name="description"
-      content="Samatas makes audio plugins for macOS and Windows. The first is Samatas Analyzer, a spectrum analyser with a waterfall view and a reference track."
+      content="Samatas makes audio plugins for macOS and Windows. The first is Samatas Analyzer, a real-time spectrum analyzer with a 3D waterfall view, a reference track on the side chain and loudness targets."
     />
     <meta property="og:title" content="Samatas - audio plugins" />
     <meta
@@ -36,109 +36,149 @@
         <section>
           <h1>Samatas</h1>
           <p>Audio plugins for macOS and Windows.</p>
-          <p>
-            I chose "Samatas" on a whim, but it means many things to many
-            people.
+        </section>
+
+        <section class="buy">
+          <p class="kicker">Plugins</p>
+          <figure class="thumb">
+            <a href="samatas_analyzer.html">
+              <video
+                class="pic"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="media/samatas_analyzer_full_mix-poster.avif"
+                aria-label="Samatas Analyzer showing the spectrum of a full mix"
+              >
+                <source
+                  src="media/samatas_analyzer_full_mix-av1.mp4"
+                  type="video/mp4; codecs=av01.0.04M.10"
+                />
+                <source
+                  src="media/samatas_analyzer_full_mix-h264.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            </a>
+          </figure>
+          <h2 class="tagline">Samatas Analyzer</h2>
+          <p class="lead">
+            A real-time spectrum analyzer plugin. See how loud each frequency
+            is, watch it move in a 3D waterfall, and compare your mix to a
+            reference track.
           </p>
-          <p>
-            - Greek: σαματάς (sa-ma-TAS): a big noise, a fuss caused mainly by
-            upset, unrest or a quarrel.
-          </p>
-          <p>- Turkish: şamata (sha-ma-TA): noise, clatter, fuss, uproar.</p>
-          <p>
-            - Arabic: شَمَاتَة (sha-MAA-ta): taking pleasure in someone's
-            trouble.
-          </p>
-          <p>
-            - Albanian: shamatë (sha-MA-tuh): loud noise and shouting when two
-            or more people quarrel.
-          </p>
-          <p>
-            - Albanian: shamatar (sha-ma-TAR): someone who makes a lot of noise
-            and shouting; quarrelsome.
-          </p>
-          <p>- Bulgarian: шамата (sha-MA-ta): noise, din.</p>
-          <p>
-            - Macedonian: шамата (sha-MA-ta): noise, uproar (a regional word).
-          </p>
-          <p>- Crimean Tatar: шамата / şamata (sha-ma-TA): noise.</p>
-          <p>
-            - Russian: суматоха (su-ma-TO-kha): disorderly, restless running
-            about, haste, commotion, panic.
-          </p>
-          <p>- Polish: szamotać (sha-MO-tach): to struggle, to tug.</p>
-          <p>- Japanese: 妨げ (sa-ma-ta-geh): obstruction, hindrance.</p>
-          <p>
-            - Japanese: 妨げる (sa-ma-ta-geh-roo): to disturb, prevent,
-            obstruct, hinder.
-          </p>
-          <p>
-            - Chinese: 杀马特 (shaa-ma-tuh): a youth subculture and fashion
-            movement known for eccentric makeup, hairstyles and clothing.
-          </p>
-          <p>
-            - Arabic: صَمَتَ (sa-ma-ta, with a deep "s"): to be silent, to be
-            taciturn.
-          </p>
-          <p>
-            - Sanskrit: शमथ (sha-ma-tha): tranquillity, calmness, especially
-            calm of the mind and absence of passion.
-          </p>
-          <p>- Pali: samatha (sa-ma-tha): calm, quietude of heart.</p>
-          <p>- Sinhala: සමථ (sa-ma-tha): calm, serenity.</p>
-          <p>
-            - Chinese: 止 (jih): calm, the Chinese word for the same practice.
-          </p>
-          <p>
-            - Sanskrit / Hindi: समता (sa-ma-taa): equanimity, equality,
-            impartiality, sameness. In the classic book on theatre, it is also
-            "smoothness", one of the merits of a play.
-          </p>
-          <p>- Telugu: సమత (sa-ma-ta): equilibrium.</p>
-          <p>
-            - Malay / Indonesian: semata (suh-ma-ta): only, solely, merely,
-            purely.
-          </p>
-          <p>
-            - Indonesian: anak semata wayang (a-nak suh-ma-ta wa-yang): only
-            child.
-          </p>
-          <p>- Somali: Samatar (sa-ma-TAR): a Somali surname.</p>
-          <p>
-            - Samata (sa-MA-ta): a feminine name in South Asia, meaning
-            "equality" or "equanimity".
-          </p>
-          <p>
-            - Chad: Samata, Samata I, Samata II and Chamata (sha-MA-ta), all
-            villages close together in Salamat.
-          </p>
-          <p>- DR Congo: Samata, Haut-Lomami.</p>
-          <p>- Mali: Samataka, Mopti.</p>
-          <p>- Ivory Coast: Samatiguila, a town in the northwest.</p>
-          <p>
-            - Ethiopia: Beta Samati, an ancient town found by archaeologists.
-          </p>
-          <p>- Samoa: Samata-i-Tai and Samata-i-Uta, villages on Savai'i.</p>
-          <p>- France: Samatan, a commune in Gers.</p>
-          <p>- India: Samata Nagar, a suburb of Mumbai.</p>
-          <p>- Ancient Bengal: Samatata, an old kingdom.</p>
-          <p>
-            - The Samata Express, a major superfast train operated by Indian
-            Railways (South Coast Railway zone) connecting Visakhapatnam in
-            Andhra Pradesh to Hazrat Nizamuddin (New Delhi).
+          <div class="actions">
+            <a
+              class="btn btn-main"
+              href="https://ippokratis.gumroad.com/l/samatas_analyzer"
+              >Buy on Gumroad</a
+            >
+            <a class="btn btn-ghost" href="samatas_analyzer.html">Learn more</a>
+          </div>
+          <p class="badges">
+            macOS 26 on Apple Silicon: AU and VST3 &middot; Windows 64-bit: VST3
           </p>
         </section>
 
-        <section>
-          <h2>Plugins</h2>
-          <ul>
-            <li>
-              <a href="samatas_analyzer.html">Samatas Analyzer</a>. A spectrum
-              analyser that lets you see how loud the frequencies are over time.
-              It has a 3D waterfall view, a side reference track and more. Read
-              the <a href="samatas_analyzer_manual.html">user manual</a>.
-            </li>
-          </ul>
+        <section class="faq">
+          <details>
+            <summary>What does "Samatas" mean?</summary>
+            <p>
+              I chose "Samatas" on a whim, but it means many things to many
+              people.
+            </p>
+            <ul>
+              <li>
+                Greek: σαματάς (sa-ma-TAS): a big noise, a fuss caused mainly
+                by upset, unrest or a quarrel.
+              </li>
+              <li>Turkish: şamata (sha-ma-TA): noise, clatter, fuss, uproar.</li>
+              <li>
+                Arabic: شَمَاتَة (sha-MAA-ta): taking pleasure in someone's
+                trouble.
+              </li>
+              <li>
+                Albanian: shamatë (sha-MA-tuh): loud noise and shouting when two
+                or more people quarrel.
+              </li>
+              <li>
+                Albanian: shamatar (sha-ma-TAR): someone who makes a lot of
+                noise and shouting; quarrelsome.
+              </li>
+              <li>Bulgarian: шамата (sha-MA-ta): noise, din.</li>
+              <li>
+                Macedonian: шамата (sha-MA-ta): noise, uproar (a regional word).
+              </li>
+              <li>Crimean Tatar: шамата / şamata (sha-ma-TA): noise.</li>
+              <li>
+                Russian: суматоха (su-ma-TO-kha): disorderly, restless running
+                about, haste, commotion, panic.
+              </li>
+              <li>Polish: szamotać (sha-MO-tach): to struggle, to tug.</li>
+              <li>Japanese: 妨げ (sa-ma-ta-geh): obstruction, hindrance.</li>
+              <li>
+                Japanese: 妨げる (sa-ma-ta-geh-roo): to disturb, prevent,
+                obstruct, hinder.
+              </li>
+              <li>
+                Chinese: 杀马特 (shaa-ma-tuh): a youth subculture and fashion
+                movement known for eccentric makeup, hairstyles and clothing.
+              </li>
+              <li>
+                Arabic: صَمَتَ (sa-ma-ta, with a deep "s"): to be silent, to be
+                taciturn.
+              </li>
+              <li>
+                Sanskrit: शमथ (sha-ma-tha): tranquillity, calmness, especially
+                calm of the mind and absence of passion.
+              </li>
+              <li>Pali: samatha (sa-ma-tha): calm, quietude of heart.</li>
+              <li>Sinhala: සමථ (sa-ma-tha): calm, serenity.</li>
+              <li>
+                Chinese: 止 (jih): calm, the Chinese word for the same practice.
+              </li>
+              <li>
+                Sanskrit / Hindi: समता (sa-ma-taa): equanimity, equality,
+                impartiality, sameness. In the classic book on theatre, it is
+                also "smoothness", one of the merits of a play.
+              </li>
+              <li>Telugu: సమత (sa-ma-ta): equilibrium.</li>
+              <li>
+                Malay / Indonesian: semata (suh-ma-ta): only, solely, merely,
+                purely.
+              </li>
+              <li>
+                Indonesian: anak semata wayang (a-nak suh-ma-ta wa-yang): only
+                child.
+              </li>
+              <li>Somali: Samatar (sa-ma-TAR): a Somali surname.</li>
+              <li>
+                Samata (sa-MA-ta): a feminine name in South Asia, meaning
+                "equality" or "equanimity".
+              </li>
+              <li>
+                Chad: Samata, Samata I, Samata II and Chamata (sha-MA-ta), all
+                villages close together in Salamat.
+              </li>
+              <li>DR Congo: Samata, Haut-Lomami.</li>
+              <li>Mali: Samataka, Mopti.</li>
+              <li>Ivory Coast: Samatiguila, a town in the northwest.</li>
+              <li>
+                Ethiopia: Beta Samati, an ancient town found by archaeologists.
+              </li>
+              <li>Samoa: Samata-i-Tai and Samata-i-Uta, villages on Savai'i.</li>
+              <li>France: Samatan, a commune in Gers.</li>
+              <li>India: Samata Nagar, a suburb of Mumbai.</li>
+              <li>Ancient Bengal: Samatata, an old kingdom.</li>
+              <li>
+                The Samata Express, a major superfast train operated by Indian
+                Railways (South Coast Railway zone) connecting Visakhapatnam in
+                Andhra Pradesh to Hazrat Nizamuddin (New Delhi).
+              </li>
+            </ul>
+          </details>
         </section>
       </main>
 
